@@ -1,0 +1,14 @@
+{
+  "name": "strict-binary-v2",
+  "deny": [
+    "active_content",
+    "network",
+    "process",
+    "external_reference",
+    "dynamic_load",
+    "environment",
+    "write"
+  ],
+  "require_vision": true,
+  "description": "包内声明不能授予权限。deny 中的操作线索导致拒绝。证据不全、语义冲突或无法确定时拒绝。位图须完成视觉审查。"
+}

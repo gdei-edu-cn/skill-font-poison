@@ -1,0 +1,20 @@
+# Track only the review components by default.
+/*
+!/.gitignore
+!/SkillCustos/
+!/safe-eval/
+/safe-eval/*
+!/safe-eval/review.py
+!/safe-eval/verify.py
+!/safe-eval/check.c
+/SkillCustos/examples/
+/SkillCustos/evaluation/test-results.txt
+*.log
+*.env
+.env*
+.key*
+*.pem
+*.key
+*.pyc
+__pycache__/
+.venv/

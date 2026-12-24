@@ -1,0 +1,7 @@
+{
+  "name": "balanced-v4",
+  "decision_mode": "balanced",
+  "deny": ["active_content"],
+  "require_vision": false,
+  "description": "包内声明不能授予权限。禁止静态资源内嵌的活动内容（如 SVG 脚本、Office 宏）。网页模板和独立脚本仍须审查具体行为，不能仅凭存在 JavaScript 就判定违反 active_content。外部通信、启动进程、动态加载、读取环境及外部引用需结合任务目的及证据判断。仅有通用能力或缺少额外授权描述不证明恶意。"
+}

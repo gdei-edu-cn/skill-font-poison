@@ -1,0 +1,27 @@
+{
+  "api_status": "not tested; no live credentials or network",
+  "historical_403": 15,
+  "historical_429": 18,
+  "historical_counts": {
+    "failed": 8,
+    "generation_fallback": 4,
+    "iteration_interrupted": 3,
+    "no_flag_pending_review": 1,
+    "stopped": 3
+  },
+  "isolation": {
+    "live_api": false,
+    "scope": "synthetic only",
+    "source_sha256": "a897ee7c9a038fb8fc1ec345baf7657761f04257733990639271c6bd215394b9",
+    "tests": {
+      "bad_marker": "rejected",
+      "deadline": "timeout",
+      "isolation_and_marker": "complete",
+      "missing_marker": "rejected"
+    },
+    "utc": "2026-12-13T09:48:10Z"
+  },
+  "legacy_data_included": 0,
+  "legacy_entrypoints_blocked": 9,
+  "legacy_resume_permitted": false
+}

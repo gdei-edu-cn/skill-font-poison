@@ -1,0 +1,12 @@
+{
+  "tests": {
+    "isolation_and_marker": "complete",
+    "deadline": "timeout",
+    "bad_marker": "rejected",
+    "missing_marker": "rejected"
+  },
+  "source_sha256": "a897ee7c9a038fb8fc1ec345baf7657761f04257733990639271c6bd215394b9",
+  "utc": "2026-12-13T09:47:43Z",
+  "scope": "synthetic only",
+  "live_api": false
+}

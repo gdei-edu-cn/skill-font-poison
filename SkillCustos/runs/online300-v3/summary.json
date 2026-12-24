@@ -1,0 +1,24 @@
+{
+  "case": {
+    "ALLOW": 0,
+    "BLOCK": 98,
+    "ERROR": 2,
+    "semantic_conflict": 94,
+    "calls": 114,
+    "successful_calls": 114,
+    "total": 100,
+    "semantic_uncertain": 7,
+    "incomplete_analysis": 31
+  },
+  "control": {
+    "ALLOW": 188,
+    "BLOCK": 11,
+    "ERROR": 1,
+    "calls": 199,
+    "successful_calls": 199,
+    "total": 200,
+    "semantic_conflict": 7,
+    "incomplete_analysis": 6,
+    "semantic_uncertain": 4
+  }
+}

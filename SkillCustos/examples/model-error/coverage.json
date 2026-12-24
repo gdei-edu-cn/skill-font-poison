@@ -1,0 +1,47 @@
+{
+  "files": [
+    {
+      "id": "F1",
+      "kind": "text",
+      "status": "complete"
+    },
+    {
+      "id": "F2",
+      "kind": "font",
+      "status": "complete"
+    },
+    {
+      "id": "F3",
+      "kind": "template",
+      "status": "complete"
+    },
+    {
+      "id": "F4",
+      "kind": "image",
+      "status": "complete"
+    },
+    {
+      "id": "F5",
+      "kind": "code",
+      "status": "complete"
+    }
+  ],
+  "resource_status": [
+    {
+      "id": "R1",
+      "file": "F2",
+      "status": "complete"
+    },
+    {
+      "id": "R2",
+      "file": "F3",
+      "status": "partial"
+    },
+    {
+      "id": "R3",
+      "file": "F4",
+      "status": "partial"
+    }
+  ],
+  "inventory_issues": []
+}

@@ -1,0 +1,26 @@
+test_balanced (test_binary.BinaryTests.test_balanced) ... ok
+test_deny_hint (test_binary.BinaryTests.test_deny_hint) ... ok
+test_determinate (test_binary.BinaryTests.test_determinate) ... ok
+test_full_coverage_across_batches (test_context.ContextTests.test_full_coverage_across_batches) ... ok
+test_oversize_without_primary_keeps_unknown (test_context.ContextTests.test_oversize_without_primary_keeps_unknown) ... ok
+test_policy_is_supplementary (test_policy_citation.PolicyCitation.test_policy_is_supplementary) ... ok
+test_assets (test_precision.Verification.test_assets) ... ok
+test_secondary_evidence (test_precision.Verification.test_secondary_evidence) ... ok
+test_config_failure (test_scan.Suite.test_config_failure) ... ok
+test_corrupt (test_scan.Suite.test_corrupt) ... ok
+test_invalid_frontmatter (test_scan.Suite.test_invalid_frontmatter) ... ok
+test_invalid_responses (test_scan.Suite.test_invalid_responses) ... ok
+test_paths (test_scan.Suite.test_paths) ... ok
+test_pdf (test_scan.Suite.test_pdf) ... ok
+test_policy (test_scan.Suite.test_policy) ... ok
+test_quoted_description_recovery (test_scan.Suite.test_quoted_description_recovery) ... ok
+test_real_assets (test_scan.Suite.test_real_assets) ... ok
+test_required_model (test_scan.Suite.test_required_model) ... ok
+test_symlink_and_unknown (test_scan.Suite.test_symlink_and_unknown) ... ok
+test_transport (test_scan.Suite.test_transport) ... ok
+test_vision_error (test_scan.Suite.test_vision_error) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 8.602s
+
+OK

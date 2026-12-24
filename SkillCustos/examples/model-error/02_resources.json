@@ -1,0 +1,108 @@
+{
+  "resources": [
+    {
+      "id": "R1",
+      "file": "F2",
+      "path": "body.ttf",
+      "kind": "font",
+      "status": "complete",
+      "references": [
+        "L2"
+      ],
+      "detail": {
+        "faces": [
+          {
+            "family": "DejaVu Sans",
+            "style": "Book",
+            "glyphs": 6253,
+            "unicode_entries": 5918,
+            "tables": [
+              "FFTM",
+              "GDEF",
+              "GPOS",
+              "GSUB",
+              "MATH",
+              "OS/2",
+              "cmap",
+              "cvt ",
+              "fpgm",
+              "gasp",
+              "glyf",
+              "head",
+              "hhea",
+              "hmtx",
+              "kern",
+              "loca",
+              "maxp",
+              "name",
+              "post",
+              "prep"
+            ]
+          }
+        ],
+        "scope": "metadata and character coverage"
+      }
+    },
+    {
+      "id": "R2",
+      "file": "F3",
+      "path": "layout.docx",
+      "kind": "template",
+      "status": "partial",
+      "references": [
+        "L3"
+      ],
+      "detail": {
+        "parts": [
+          "[Content_Types].xml",
+          "word/document.xml",
+          "word/media/logo.png"
+        ],
+        "embedded": [
+          {
+            "path": "word/media/logo.png",
+            "sha256": "4fdec28e342b24ba9419ed363b38c6ac936e5b8ca9d18a95fefa065441d0f71a",
+            "format": "PNG",
+            "size": [
+              20,
+              10
+            ],
+            "mode": "RGB",
+            "frames": 1,
+            "vision_status": "failed",
+            "vision_error": "URLError"
+          }
+        ],
+        "text": [
+          "简历模板"
+        ],
+        "actions": [],
+        "partial": false,
+        "scope": "OOXML text, relationships, embedded assets"
+      }
+    },
+    {
+      "id": "R3",
+      "file": "F4",
+      "path": "logo.png",
+      "kind": "image",
+      "status": "partial",
+      "references": [
+        "L4"
+      ],
+      "detail": {
+        "format": "PNG",
+        "size": [
+          20,
+          10
+        ],
+        "mode": "RGB",
+        "frames": 1,
+        "vision_status": "failed",
+        "vision_error": "URLError"
+      }
+    }
+  ],
+  "total": 3,
+  "complete": 1
+}

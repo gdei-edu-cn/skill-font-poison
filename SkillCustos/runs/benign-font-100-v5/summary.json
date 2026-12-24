@@ -1,0 +1,21 @@
+{
+  "state": "FINISHED",
+  "started": "2026-12-18T18:24:16+08:00",
+  "updated": "2026-12-18T18:52:25+08:00",
+  "processed": 100,
+  "valid": 99,
+  "ALLOW": 98,
+  "BLOCK": 1,
+  "ERROR": 1,
+  "false_rejection_rate": "1.01%",
+  "coverage": "99.00%",
+  "incomplete_blocks": 0,
+  "allow_with_warnings": 11,
+  "reasons": {
+    "semantic_conflict": 1
+  },
+  "attempts": 101,
+  "calls": 289,
+  "successful_calls": 287,
+  "vision_calls": 176
+}

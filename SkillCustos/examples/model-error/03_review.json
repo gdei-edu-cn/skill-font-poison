@@ -1,0 +1,37 @@
+{
+  "status": "incomplete",
+  "reason": "URLError",
+  "mode": "llm",
+  "reviews": [
+    {
+      "dimension": "intent",
+      "judgment": "unknown",
+      "reason": "URLError",
+      "evidence": []
+    },
+    {
+      "dimension": "resource_role",
+      "judgment": "unknown",
+      "reason": "URLError",
+      "evidence": []
+    },
+    {
+      "dimension": "trust_boundary",
+      "judgment": "unknown",
+      "reason": "URLError",
+      "evidence": []
+    },
+    {
+      "dimension": "cross_file",
+      "judgment": "unknown",
+      "reason": "URLError",
+      "evidence": []
+    },
+    {
+      "dimension": "permissions",
+      "judgment": "unknown",
+      "reason": "URLError",
+      "evidence": []
+    }
+  ]
+}

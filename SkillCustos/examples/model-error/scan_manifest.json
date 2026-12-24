@@ -1,0 +1,25 @@
+{
+  "version": "0.3.0",
+  "policy_sha256": "99a681b798877394ce9d26583cd02709af1ffc941922862e00257bcf5c237e12",
+  "inventory_sha256": "9ea5f2d99e8de5265fe4510bfdb048c0d3c585c3c9ba81f529ebdcf9d400c508",
+  "prompt_sha256": "6423aae3367b1797cc482934ecd119f5b3ea4d29c888eb829c2323446374a4ae",
+  "model_calls": [
+    {
+      "model": "glm-5.3-flash",
+      "kind": "vision",
+      "success": false
+    },
+    {
+      "model": "glm-5.3-flash",
+      "kind": "vision",
+      "success": false
+    },
+    {
+      "model": "glm-5.3-flash",
+      "kind": "review",
+      "success": false
+    }
+  ],
+  "runtime_seconds": 0.747,
+  "vision_requested": true
+}

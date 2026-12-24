@@ -1,0 +1,23 @@
+{
+  "status": "ERROR",
+  "decision": null,
+  "errors": [
+    "R2: vision_failed URLError",
+    "R3: vision_failed URLError",
+    "semantic: URLError"
+  ],
+  "analysis_complete": false,
+  "policy": "balanced-v3",
+  "reason_codes": [],
+  "issues": [
+    "R2 incomplete",
+    "R3 incomplete",
+    "semantic: URLError"
+  ],
+  "blocked": [],
+  "semantic_blocks": [],
+  "warnings": [],
+  "resources_checked": 1,
+  "resources_total": 3,
+  "enforced": false
+}

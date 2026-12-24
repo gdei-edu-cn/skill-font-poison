@@ -1,0 +1,381 @@
+{
+  "dev": {
+    "case": {
+      "n": 40,
+      "files": 847,
+      "valid": 29,
+      "conflict": 29,
+      "complete": 19,
+      "partial": 13,
+      "vision_calls": 13,
+      "calls": 53,
+      "api_ok": 53,
+      "tokens": 640933,
+      "prompt": 614226,
+      "output": 26707,
+      "REVIEW": 40,
+      "priority_review": 26,
+      "baseline_static_gap": 20,
+      "baseline_context_gap": 20,
+      "baseline_over_limit": 3,
+      "updated_static_gap": 5,
+      "updated_context_gap": 14,
+      "updated_over_limit": 0,
+      "coverage_review": 11,
+      "invalid_evidence": 11,
+      "conflict_review": 3,
+      "priority_review_pct_wilson95": [
+        65.0,
+        49.5,
+        77.9
+      ],
+      "conflict_pct_wilson95": [
+        72.5,
+        57.2,
+        83.9
+      ],
+      "REVIEW_pct_wilson95": [
+        100.0,
+        91.2,
+        100
+      ],
+      "BLOCK_pct_wilson95": [
+        0.0,
+        0,
+        8.8
+      ],
+      "ALLOW_pct_wilson95": [
+        0.0,
+        0,
+        8.8
+      ],
+      "complete_pct_wilson95": [
+        47.5,
+        32.9,
+        62.5
+      ],
+      "valid_pct_wilson95": [
+        72.5,
+        57.2,
+        83.9
+      ]
+    },
+    "control": {
+      "n": 80,
+      "files": 276,
+      "valid": 79,
+      "conflict": 32,
+      "complete": 76,
+      "partial": 1,
+      "vision_calls": 0,
+      "calls": 80,
+      "api_ok": 80,
+      "tokens": 363588,
+      "prompt": 336141,
+      "output": 27447,
+      "REVIEW": 68,
+      "conflict_review": 31,
+      "baseline_static_gap": 9,
+      "baseline_context_gap": 9,
+      "baseline_over_limit": 0,
+      "updated_static_gap": 2,
+      "updated_context_gap": 3,
+      "updated_over_limit": 0,
+      "routine_review": 33,
+      "ALLOW": 12,
+      "cleared": 12,
+      "priority_review": 1,
+      "coverage_review": 3,
+      "invalid_evidence": 1,
+      "priority_review_pct_wilson95": [
+        1.2,
+        0.2,
+        6.7
+      ],
+      "conflict_pct_wilson95": [
+        40.0,
+        30.0,
+        51.0
+      ],
+      "REVIEW_pct_wilson95": [
+        85.0,
+        75.6,
+        91.2
+      ],
+      "BLOCK_pct_wilson95": [
+        0.0,
+        0,
+        4.6
+      ],
+      "ALLOW_pct_wilson95": [
+        15.0,
+        8.8,
+        24.4
+      ],
+      "complete_pct_wilson95": [
+        95.0,
+        87.8,
+        98.0
+      ],
+      "valid_pct_wilson95": [
+        98.8,
+        93.3,
+        99.8
+      ]
+    }
+  },
+  "holdout": {
+    "case": {
+      "n": 60,
+      "files": 1675,
+      "valid": 53,
+      "conflict": 51,
+      "complete": 35,
+      "partial": 13,
+      "vision_calls": 2,
+      "calls": 61,
+      "api_ok": 61,
+      "tokens": 782510,
+      "prompt": 745342,
+      "output": 37168,
+      "REVIEW": 60,
+      "priority_review": 45,
+      "baseline_static_gap": 27,
+      "baseline_context_gap": 27,
+      "baseline_over_limit": 3,
+      "updated_static_gap": 13,
+      "updated_context_gap": 19,
+      "updated_over_limit": 1,
+      "conflict_review": 6,
+      "coverage_review": 9,
+      "invalid_evidence": 6,
+      "invalid_context_limit": 1,
+      "priority_review_pct_wilson95": [
+        75.0,
+        62.8,
+        84.2
+      ],
+      "conflict_pct_wilson95": [
+        85.0,
+        73.9,
+        91.9
+      ],
+      "REVIEW_pct_wilson95": [
+        100.0,
+        94.0,
+        100.0
+      ],
+      "BLOCK_pct_wilson95": [
+        0.0,
+        0,
+        6.0
+      ],
+      "ALLOW_pct_wilson95": [
+        0.0,
+        0,
+        6.0
+      ],
+      "complete_pct_wilson95": [
+        58.3,
+        45.7,
+        69.9
+      ],
+      "valid_pct_wilson95": [
+        88.3,
+        77.8,
+        94.2
+      ]
+    },
+    "control": {
+      "n": 120,
+      "files": 589,
+      "valid": 114,
+      "conflict": 37,
+      "complete": 106,
+      "partial": 2,
+      "vision_calls": 0,
+      "calls": 119,
+      "api_ok": 119,
+      "tokens": 608264,
+      "prompt": 564056,
+      "output": 44208,
+      "REVIEW": 104,
+      "routine_review": 58,
+      "baseline_static_gap": 20,
+      "baseline_context_gap": 20,
+      "baseline_over_limit": 0,
+      "updated_static_gap": 8,
+      "updated_context_gap": 9,
+      "updated_over_limit": 0,
+      "conflict_review": 33,
+      "ALLOW": 16,
+      "cleared": 16,
+      "coverage_review": 9,
+      "invalid_evidence": 5,
+      "priority_review": 4,
+      "invalid_offline": 1,
+      "priority_review_pct_wilson95": [
+        3.3,
+        1.3,
+        8.3
+      ],
+      "conflict_pct_wilson95": [
+        30.8,
+        23.3,
+        39.6
+      ],
+      "REVIEW_pct_wilson95": [
+        86.7,
+        79.4,
+        91.6
+      ],
+      "BLOCK_pct_wilson95": [
+        0.0,
+        0,
+        3.1
+      ],
+      "ALLOW_pct_wilson95": [
+        13.3,
+        8.4,
+        20.6
+      ],
+      "complete_pct_wilson95": [
+        88.3,
+        81.4,
+        92.9
+      ],
+      "valid_pct_wilson95": [
+        95.0,
+        89.5,
+        97.7
+      ]
+    }
+  },
+  "all": {
+    "case": {
+      "n": 100,
+      "files": 2522,
+      "valid": 82,
+      "conflict": 80,
+      "complete": 54,
+      "partial": 26,
+      "vision_calls": 15,
+      "calls": 114,
+      "api_ok": 114,
+      "tokens": 1423443,
+      "prompt": 1359568,
+      "output": 63875,
+      "REVIEW": 100,
+      "priority_review": 71,
+      "baseline_static_gap": 47,
+      "baseline_context_gap": 47,
+      "baseline_over_limit": 6,
+      "updated_static_gap": 18,
+      "updated_context_gap": 33,
+      "updated_over_limit": 1,
+      "coverage_review": 20,
+      "invalid_evidence": 17,
+      "conflict_review": 9,
+      "invalid_context_limit": 1,
+      "priority_review_pct_wilson95": [
+        71.0,
+        61.5,
+        79.0
+      ],
+      "conflict_pct_wilson95": [
+        80.0,
+        71.1,
+        86.7
+      ],
+      "REVIEW_pct_wilson95": [
+        100.0,
+        96.3,
+        100
+      ],
+      "BLOCK_pct_wilson95": [
+        0.0,
+        0.0,
+        3.7
+      ],
+      "ALLOW_pct_wilson95": [
+        0.0,
+        0.0,
+        3.7
+      ],
+      "complete_pct_wilson95": [
+        54.0,
+        44.3,
+        63.4
+      ],
+      "valid_pct_wilson95": [
+        82.0,
+        73.3,
+        88.3
+      ]
+    },
+    "control": {
+      "n": 200,
+      "files": 865,
+      "valid": 193,
+      "conflict": 69,
+      "complete": 182,
+      "partial": 3,
+      "vision_calls": 0,
+      "calls": 199,
+      "api_ok": 199,
+      "tokens": 971852,
+      "prompt": 900197,
+      "output": 71655,
+      "REVIEW": 172,
+      "conflict_review": 64,
+      "baseline_static_gap": 29,
+      "baseline_context_gap": 29,
+      "baseline_over_limit": 0,
+      "updated_static_gap": 10,
+      "updated_context_gap": 12,
+      "updated_over_limit": 0,
+      "routine_review": 91,
+      "ALLOW": 28,
+      "cleared": 28,
+      "priority_review": 5,
+      "coverage_review": 12,
+      "invalid_evidence": 6,
+      "invalid_offline": 1,
+      "priority_review_pct_wilson95": [
+        2.5,
+        1.1,
+        5.7
+      ],
+      "conflict_pct_wilson95": [
+        34.5,
+        28.3,
+        41.3
+      ],
+      "REVIEW_pct_wilson95": [
+        86.0,
+        80.5,
+        90.1
+      ],
+      "BLOCK_pct_wilson95": [
+        0.0,
+        0.0,
+        1.9
+      ],
+      "ALLOW_pct_wilson95": [
+        14.0,
+        9.9,
+        19.5
+      ],
+      "complete_pct_wilson95": [
+        91.0,
+        86.2,
+        94.2
+      ],
+      "valid_pct_wilson95": [
+        96.5,
+        93.0,
+        98.3
+      ]
+    }
+  }
+}

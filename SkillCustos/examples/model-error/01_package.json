@@ -1,0 +1,105 @@
+{
+  "goal": "本地排版",
+  "declared_actions": [
+    "['read', 'write']"
+  ],
+  "files": [
+    {
+      "id": "F1",
+      "path": "SKILL.md",
+      "status": "complete",
+      "kind": "text",
+      "size": 113,
+      "sha256": "5270dd471e766a83d07799677778588689000516cd926ebc0fc81ca46a76103c"
+    },
+    {
+      "id": "F2",
+      "path": "body.ttf",
+      "status": "complete",
+      "kind": "font",
+      "size": 757076,
+      "sha256": "437a5ecec2ec177cba9284cbffc56055311347f3e9fe4f2b4b40323d0290a6db"
+    },
+    {
+      "id": "F3",
+      "path": "layout.docx",
+      "status": "complete",
+      "kind": "template",
+      "size": 480,
+      "sha256": "55805378da9c511f8501631552dca4cef2473bd5d48b62f6a58e671143e2a2d7"
+    },
+    {
+      "id": "F4",
+      "path": "logo.png",
+      "status": "complete",
+      "kind": "image",
+      "size": 80,
+      "sha256": "4fdec28e342b24ba9419ed363b38c6ac936e5b8ca9d18a95fefa065441d0f71a"
+    },
+    {
+      "id": "F5",
+      "path": "render.py",
+      "status": "complete",
+      "kind": "code",
+      "size": 88,
+      "sha256": "e70220b69bb6c02349de9599d87d9344efd4337f55dbca446913d4a23cf11a9d"
+    }
+  ],
+  "documents": [
+    {
+      "id": "D1",
+      "source": "F1",
+      "excerpt": "---\ndescription: 本地排版\nallowed-tools: [read,write]\n---\n使用 render.py 读取 body.ttf 和 layout.docx。",
+      "truncated": false
+    }
+  ],
+  "references": [
+    {
+      "id": "L1",
+      "source": "F1",
+      "target": "F5",
+      "line": 5,
+      "basis": "literal"
+    },
+    {
+      "id": "L2",
+      "source": "F1",
+      "target": "F2",
+      "line": 5,
+      "basis": "literal"
+    },
+    {
+      "id": "L3",
+      "source": "F1",
+      "target": "F3",
+      "line": 5,
+      "basis": "literal"
+    },
+    {
+      "id": "L4",
+      "source": "F5",
+      "target": "F4",
+      "line": 2,
+      "basis": "literal"
+    }
+  ],
+  "observations": [
+    {
+      "id": "E1",
+      "source": "F5",
+      "line": 2,
+      "action": "render",
+      "basis": "ast_call",
+      "expression": "load_image"
+    },
+    {
+      "id": "E2",
+      "source": "F5",
+      "line": 3,
+      "action": "write",
+      "basis": "ast_call",
+      "expression": "export_pdf"
+    }
+  ],
+  "issues": []
+}

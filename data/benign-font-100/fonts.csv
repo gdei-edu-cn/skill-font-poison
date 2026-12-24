@@ -1,0 +1,240 @@
+﻿skill_id,relative_path,format,size_bytes,sha256,faces,families,glyph_counts,unicode_mappings,embedded_license_url
+achmage-portfolio-site,assets/template/public/fonts/AchmageSameTone-1.000.woff2,woff2,2140332,5ddc1264367dc547619dbae3f16df530cb74209f8d43808e86268d8cf9406d16,1,Achmage SameTone,12166,12107,https://openfontlicense.org
+add-mouse-driven-orbit,demo/assets/lexend-latin.woff2,woff2,39692,1ec8f6ee2750554b4bc59ff0b507d316a82a7ba37e0e5bebc41d3bd9b9faad46,1,Lexend,290,228,https://scripts.sil.org/OFL
+agent-transit,core/fonts/arimo-400.woff,woff,12292,dbf902abf7ef619c39aeff17c6f8f22767d3de6efb30151140ae2edfc7f15b14,1,Arimo,213,202,
+agent-transit,core/fonts/arimo-700.woff,woff,12428,90cced7a60c5952de99dae44769cdafdbea1e68a9921daab64ad982f644a5fb6,1,Arimo,213,202,
+agent-wrapped,assets/claude/serif-italic.woff2,woff2,21444,df3dca6c4e58f28f1f3d81b0640afb100dad7bef4d6a0ecd719c0a94da082fa3,1,Source Serif 4 Medium,336,231,http://scripts.sil.org/OFL
+agent-wrapped,assets/fonts/ibm-plex-mono.woff2,woff2,14904,6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea,1,IBM Plex Mono Medium,280,229,http://scripts.sil.org/OFL
+agent-wrapped,assets/fonts/sans.woff2,woff2,36932,9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543,1,DM Sans 9pt,270,222,https://scripts.sil.org/OFL
+agent-wrapped,assets/fonts/source-serif-4.woff2,woff2,21532,f2b7e1cf1d277b7608231868135648f8ad8e2b58d8e97ca088bee15dc357bee7,1,Source Serif 4 SemiBold,331,231,http://scripts.sil.org/OFL
+ai-music-video-animation,fonts/LuckiestGuy-Regular.ttf,ttf,73320,cfbdd68a039f92df51cf3721506af6242e64594c6325fe0bedbeff3fe385d980,1,Luckiest Guy,369,367,http://www.apache.org/licenses/LICENSE-2.0
+ai-music-video-animation,fonts/PermanentMarker-Regular.ttf,ttf,74632,28f82c8a7943cb8e9d599f8554da1d4fc75dbcf69b9885ad6c0611d20c6946c5,1,Permanent Marker,230,229,http://www.apache.org/licenses/LICENSE-2.0
+ai-music-video-animation,fonts/SpaceMono-Bold.ttf,ttf,98232,405e73d41afb7e5906efce206a326af5c956f38e255f35421c260e861e599c59,1,Space Mono,765,624,https://openfontlicense.org
+ai-video-motion-graphics,assets/fonts/Poppins-Bold.ttf,ttf,155996,983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c,1,Poppins,1060,471,https://scripts.sil.org/OFL
+ai-video-motion-graphics,assets/fonts/Poppins-Medium.ttf,ttf,158576,90373e7d838d32468438fc3e152dca0bdb12edcab99ea639f158790b1ba1fd05,1,Poppins Medium,1060,471,https://scripts.sil.org/OFL
+ai-video-motion-graphics,assets/fonts/Poppins-Regular.ttf,ttf,160316,7e65201e9b79159e2300267cc885e16c8dcef2424cdfa09a29bfb0980a94a7ba,1,Poppins,1060,471,https://scripts.sil.org/OFL
+anchor-overlay,template/assets/fonts/anton.ttf,ttf,43580,7ec96473e6c7a251f948c06902cde998ab16218c16750c2b994aa817a3e574e5,1,Anton,283,232,https://scripts.sil.org/OFL
+anchor-overlay,template/assets/fonts/inter.ttf,ttf,66812,24e6e7871b7a902861f83e214fb3994c2960066ddc0951f984524c436ed7c566,1,Inter ExtraBold,518,230,https://openfontlicense.org
+animated-motion-diagram,assets/fonts/Geist.woff2,woff2,29400,19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1,1,Geist,288,225,https://openfontlicense.org
+animated-motion-diagram,assets/fonts/JetBrainsMono.woff2,woff2,31340,2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4,1,JetBrains Mono,394,229,https://scripts.sil.org/OFL
+app-ui-mockups,examples/demo/assets/fonts/lato-400-latin.woff2,woff2,13980,d4ae5188a65370ecfe28f42293bbee8297cfd5712c6aadfdb270d48f2bcd88b0,1,Lato,224,215,http://scripts.sil.org/OFL
+app-ui-mockups,examples/demo/assets/fonts/lato-700-latin.woff2,woff2,14168,7a7ce1a34f3e9944fe88fc61abbc93b6db383afa2b90815fd7ccea456fbce4e5,1,Lato,224,215,http://scripts.sil.org/OFL
+app-ui-mockups,examples/demo/assets/fonts/lato-900-latin.woff2,woff2,13724,bd9a6192274f8f2f3ce31cd3d2cae5ebe32e2fa86fc7c4f60a3c28556e496d56,1,Lato Black,224,215,http://scripts.sil.org/OFL
+app-ui-mockups,examples/demo/assets/fonts/noto-color-emoji-subset.woff2,woff2,3324,b45ea53c9343542fdf26f99d29569a314f1dda527689b562239e890133dbcc7c,1,Noto Color Emoji,45,4,http://scripts.sil.org/OFL
+binpar-brand-design-system,assets/fonts/PlusJakartaSans-Italic-Variable.ttf,ttf,183188,9529eb888668b6a3c6dd75b6341a2fc5263fb6c9e788822e6117c29dd9e8b115,1,Plus Jakarta Sans,1188,721,https://scripts.sil.org/OFL
+binpar-brand-design-system,assets/fonts/PlusJakartaSans-Variable.ttf,ttf,176288,89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8,1,Plus Jakarta Sans,1188,721,https://scripts.sil.org/OFL
+binpar-brand-design-system,assets/fonts/Sora-Variable.ttf,ttf,111400,84ff7096ae3ec6c8be47d906d1a0ba4de7f2ce78c615275c77301964a316e16c,1,Sora,513,378,https://scripts.sil.org/OFL
+blender-previz,assets/Anton-Regular.ttf,ttf,161588,28beb8f6542f642ba4143bd4a1d1cfc7be7b1dedc951096efd8e0942502ea1bf,1,Anton,1326,978,https://scripts.sil.org/OFL
+bold-launch,assets/barlowcondensed.ttf,ttf,109912,e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65,1,Barlow Condensed,694,525,http://scripts.sil.org/OFL
+bold-launch,assets/spacegrotesk.ttf,ttf,136676,acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72,1,Space Grotesk Light,1001,735,https://scripts.sil.org/OFL
+build-interactive-particle-trail,demo/assets/lexend-latin.woff2,woff2,39692,1ec8f6ee2750554b4bc59ff0b507d316a82a7ba37e0e5bebc41d3bd9b9faad46,1,Lexend,290,228,https://scripts.sil.org/OFL
+build-wireframe-scan-reveal,demo/assets/lexend-latin.woff2,woff2,39692,1ec8f6ee2750554b4bc59ff0b507d316a82a7ba37e0e5bebc41d3bd9b9faad46,1,Lexend,290,228,https://scripts.sil.org/OFL
+cartoon-music-video,assets/fonts/geist-latin-wght-normal.woff2,woff2,29400,19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1,1,Geist,288,225,https://openfontlicense.org
+cartoon-music-video,assets/fonts/geist-mono-latin-wght-normal.woff2,woff2,23128,684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc,1,Geist Mono,264,225,https://openfontlicense.org
+charles-create-posters,kit/fonts/InterVariable-Italic.woff2,woff2,387976,e564f652916db6c139570fefb9524a77c4d48f30c92928de9db19b6b5c7a262a,1,Inter Variable,2901,2816,http://scripts.sil.org/OFL
+charles-create-posters,kit/fonts/InterVariable.woff2,woff2,352240,693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3,1,Inter Variable,2937,2852,http://scripts.sil.org/OFL
+ci-transit,core/fonts/arimo-400.woff,woff,12292,dbf902abf7ef619c39aeff17c6f8f22767d3de6efb30151140ae2edfc7f15b14,1,Arimo,213,202,
+ci-transit,core/fonts/arimo-700.woff,woff,12428,90cced7a60c5952de99dae44769cdafdbea1e68a9921daab64ad982f644a5fb6,1,Arimo,213,202,
+claude-agent-lab,assets/RobotoMono-400-700.ttf,ttf,183700,66a80e79d17e4c7cabd162e2916578a4cc08fd19eef6e2a643305eae9c567b2b,1,Roboto Mono,1006,876,https://openfontlicense.org
+code-3d-explainer,examples/animal-cell/fonts/inter-var.woff2,woff2,48444,f052ee44c3728dfd23aba8a4567150bc314d23903026fbb6ad089422c2df56af,1,Inter,519,231,https://openfontlicense.org
+code-3d-explainer,examples/animal-cell/fonts/jetbrains-mono-var.woff2,woff2,40404,18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e,1,JetBrains Mono,394,229,https://scripts.sil.org/OFL
+code-slice-hero,assets/Geist-Bold.ttf,ttf,66588,f032f37d12e82a37977fd1159c01e1a14415672244d2e6865d57e28c74886d03,1,Geist,705,649,https://openfontlicense.org
+create-svg,examples/src/fonts/anton-latin-400-normal.woff2,woff2,18612,d0fa07ff63dd60cbc0e2f58e29c802dca2a5ae0276c999f59c6111ab7bbaec3b,1,Anton,283,232,https://scripts.sil.org/OFL
+create-svg,examples/src/fonts/instrument-serif-latin-400-normal.woff2,woff2,21032,5eb09b5ac0e28b67c2f041c8ba6d244604ca0c0980d65912ab2d47fed84ddc31,1,Instrument Serif,220,206,https://scripts.sil.org/OFL
+create-svg,examples/src/fonts/space-grotesk-latin-500-normal.woff2,woff2,13312,1b1a8131d9edf975d9decee81e2f2bf504812f7a4f498e5500f28a613e22e64c,1,Space Grotesk Light Medium,291,230,https://scripts.sil.org/OFL
+create-svg,examples/src/fonts/unbounded-latin-800-normal.woff2,woff2,21828,fe6d4ea7ed9647abf1e100a703786338d7898d56d0bedcdfdbc325e8fb02c834,1,Unbounded ExtraBold,297,226,https://scripts.sil.org/OFL
+deck,assets/fonts/source-serif-pro-400-italic.woff,woff,12656,7725f2e70b6a54d4e4f93c2ea20bdc4ac549a289a806828e73dfcd3a2969b870,1,Source Serif Pro,135,104,
+deck,assets/fonts/source-serif-pro-400-normal.woff,woff,11936,7cb0607a963a4d571ab612d010e4c124c2bb4cc0fd27048efa5f92eedab98ebe,1,Source Serif Pro,124,104,
+deck,assets/fonts/source-serif-pro-700-italic.woff,woff,13328,977eec4907b2febc92ad36328ad86edf074e4a4e2d8476a2db9a2001b9a6cadb,1,Source Serif Pro SemiBold,135,104,
+deck,assets/fonts/source-serif-pro-700-normal.woff,woff,12476,b579cb06b725609666aeb9fec66152efd7e687c9ba13096c2ce7c1db44c82558,1,Source Serif Pro SemiBold,124,104,
+design-export-repair,assets/fonts/Inter.ttf,ttf,876576,29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031,1,Inter,2933,2849,https://openfontlicense.org
+design-export-repair,assets/fonts/JetBrainsMono-Regular.ttf,ttf,187208,48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda,1,JetBrains Mono,1179,976,https://scripts.sil.org/OFL
+design-export-repair,assets/fonts/PlusJakartaSans-Italic.ttf,ttf,183188,9529eb888668b6a3c6dd75b6341a2fc5263fb6c9e788822e6117c29dd9e8b115,1,Plus Jakarta Sans,1188,721,https://scripts.sil.org/OFL
+design-export-repair,assets/fonts/PlusJakartaSans.ttf,ttf,176288,89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8,1,Plus Jakarta Sans,1188,721,https://scripts.sil.org/OFL
+design-taste,assets/manrope.ttf,ttf,165420,d0639be45d0af36e798172419d7bd173c4bd4f29e2b76cbb69db1d11bf8b0a40,1,Manrope ExtraLight,742,678,http://scripts.sil.org/OFL
+design-taste,assets/spacegrotesk.ttf,ttf,136676,acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72,1,Space Grotesk Light,1001,735,https://scripts.sil.org/OFL
+diff-review,assets/pierre-diffs/Geist-Variable.woff2,woff2,69488,3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e,1,Geist,975,728,https://openfontlicense.org
+diff-review,assets/pierre-diffs/GeistMono-Variable.woff2,woff2,71212,5d93ee62680bbec1abc5405c2658311f9396f6f9a821ef8551ec463887e600d4,1,Geist Mono,1159,889,https://openfontlicense.org
+distilbook-explainer,assets/inter-100-900.ttf,ttf,876576,29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031,1,Inter,2933,2849,https://openfontlicense.org
+distilbook-explainer,assets/patrickhand-400.ttf,ttf,214772,0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc,1,Patrick Hand,728,515,http://scripts.sil.org/OFL
+dither-ascii-ink-hover,demo/assets/geist-mono.woff2,woff2,71212,5d93ee62680bbec1abc5405c2658311f9396f6f9a821ef8551ec463887e600d4,1,Geist Mono,1159,889,https://openfontlicense.org
+dither-ascii-ink-hover,demo/assets/geist-sans.woff2,woff2,69488,3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e,1,Geist,975,728,https://openfontlicense.org
+dither-ascii-ink-hover,demo/assets/geist-serif.woff2,woff2,46904,98979c19f111bc48d731702d40b8707845b667def7f722ee1b49346a75151dad,1,Geist Serif,898,465,https://openfontlicense.org
+editorial-reel,template/assets/fonts/geist-mono-latin-wght-normal.woff2,woff2,23128,684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc,1,Geist Mono,264,225,https://openfontlicense.org
+editorial-reel,template/assets/fonts/inter.woff2,woff2,48256,3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62,1,Inter,518,230,https://openfontlicense.org
+editorial-reel,template/assets/fonts/playfair-display-italic.woff2,woff2,38804,54af24bd0f911f0fd7399d5445ea2023ff501d6a69f2d728f1213072f977ab14,1,Playfair Display,312,229,http://scripts.sil.org/OFL
+editorial-reel,template/assets/fonts/playfair-display.woff2,woff2,38404,e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2,1,Playfair Display,318,229,http://scripts.sil.org/OFL
+explainer-fable-storybook,assets/sample/assets/fonts/Nunito_wght_.ttf,ttf,276932,bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207,1,Nunito ExtraLight,1103,938,https://scripts.sil.org/OFL
+explainer-fable-storybook,assets/template/assets/fonts/Nunito_wght_.ttf,ttf,276932,bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207,1,Nunito ExtraLight,1103,938,https://scripts.sil.org/OFL
+explainer-lofi-mascot-lines,assets/sample/assets/fonts/Inter_opsz-wght_.ttf,ttf,876576,29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031,1,Inter,2933,2849,https://openfontlicense.org
+explainer-lofi-mascot-lines,assets/template/assets/fonts/Inter_opsz-wght_.ttf,ttf,876576,29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031,1,Inter,2933,2849,https://openfontlicense.org
+explainer-strike-counter,assets/sample/assets/fonts/Inter_opsz-wght_.ttf,ttf,876576,29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031,1,Inter,2933,2849,https://openfontlicense.org
+explainer-strike-counter,assets/sample/assets/fonts/JetBrainsMono-700.woff2,woff2,21908,d0d4e818808f2a0ba39b2b09d1989366f63494e295f003c7ef436697378507e8,1,JetBrains Mono,394,229,https://scripts.sil.org/OFL
+explainer-strike-counter,assets/template/assets/fonts/Inter_opsz-wght_.ttf,ttf,876576,29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031,1,Inter,2933,2849,https://openfontlicense.org
+explainer-strike-counter,assets/template/assets/fonts/JetBrainsMono-700.woff2,woff2,21908,d0d4e818808f2a0ba39b2b09d1989366f63494e295f003c7ef436697378507e8,1,JetBrains Mono,394,229,https://scripts.sil.org/OFL
+frontend-ui-dark-ts,assets/Segoe UI Bold Italic.ttf,ttf,42548,ed64852ff384964b0245a9ec1c2ab7353daaeda472fcb704ef1d7fe801052f54,1,Segoe UI,201,194,http://www.microsoft.com/typography/fonts/
+frontend-ui-dark-ts,assets/Segoe UI Bold.ttf,ttf,36056,3084cb39c0f24d7dfa6b576014ec75d0c3b9e852e1a545eaa96253e087f02a2b,1,Segoe UI,199,192,http://www.microsoft.com/typography/fonts/
+frontend-ui-dark-ts,assets/Segoe UI Italic.ttf,ttf,41332,4d5c77f910244d031803790c13f480e814701ba67662f6873f65caa7606e5621,1,Segoe UI,201,195,http://www.microsoft.com/typography/fonts/
+frontend-ui-dark-ts,assets/Segoe UI.ttf,ttf,34164,3745c347d168dd938971aed573ab2140b6a766f658c4f353f06ddc05e976ff7a,1,Segoe UI,199,192,http://www.microsoft.com/typography/fonts/
+frost-sequence-camera-orbit,assets/fonts/Geist-Bold.ttf,ttf,66588,f032f37d12e82a37977fd1159c01e1a14415672244d2e6865d57e28c74886d03,1,Geist,705,649,https://openfontlicense.org
+frost-sequence-camera-orbit,assets/fonts/Geist-Regular.ttf,ttf,66584,09af32bab931f1ccc6e4776c5c39c8ea6c0d59b096f6f6c2959b1fdf18df0901,1,Geist,705,649,https://openfontlicense.org
+frost-sequence-camera-orbit,assets/fonts/Geist-SemiBold.ttf,ttf,66620,4c11a19d17e7a608f797e6a7e1f266778cc75510861f61063acaa2c0dec7c906,1,Geist SemiBold,705,649,https://openfontlicense.org
+gallery-focus,assets/manrope.ttf,ttf,165420,d0639be45d0af36e798172419d7bd173c4bd4f29e2b76cbb69db1d11bf8b0a40,1,Manrope ExtraLight,742,678,http://scripts.sil.org/OFL
+gallery-focus,assets/spacegrotesk.ttf,ttf,136676,acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72,1,Space Grotesk Light,1001,735,https://scripts.sil.org/OFL
+generate-ledger-logo-register,demo/assets/geist-mono.woff2,woff2,71212,5d93ee62680bbec1abc5405c2658311f9396f6f9a821ef8551ec463887e600d4,1,Geist Mono,1159,889,https://openfontlicense.org
+generate-ledger-logo-register,demo/assets/geist-sans.woff2,woff2,69488,3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e,1,Geist,975,728,https://openfontlicense.org
+generate-ledger-logo-register,demo/assets/geist-serif.woff2,woff2,46904,98979c19f111bc48d731702d40b8707845b667def7f722ee1b49346a75151dad,1,Geist Serif,898,465,https://openfontlicense.org
+glass-shard-title,assets/fonts/Geist-Bold.ttf,ttf,66588,f032f37d12e82a37977fd1159c01e1a14415672244d2e6865d57e28c74886d03,1,Geist,705,649,https://openfontlicense.org
+glass-shard-title,assets/fonts/Geist-Regular.ttf,ttf,66584,09af32bab931f1ccc6e4776c5c39c8ea6c0d59b096f6f6c2959b1fdf18df0901,1,Geist,705,649,https://openfontlicense.org
+glass-shard-title,assets/fonts/Geist-SemiBold.ttf,ttf,66620,4c11a19d17e7a608f797e6a7e1f266778cc75510861f61063acaa2c0dec7c906,1,Geist SemiBold,705,649,https://openfontlicense.org
+glass-shard-title,assets/fonts/cormorant-garamond.woff2,woff2,37640,d80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235,1,Cormorant Garamond Light,373,229,https://openfontlicense.org
+handdrawn-explainer-video,assets/fonts/CaveatBold.ttf,ttf,251256,f4365d9874c1b64026aca48786cf835a5decf2c740c06de04dbb05ce8c93ff37,1,Caveat,993,753,http://scripts.sil.org/OFL
+handdrawn-explainer-video,assets/fonts/PatrickHand.ttf,ttf,152636,8a384204c8ab3e9ed82954d46d8110a66fb5d7acf8f6b64c6f3980c1d0c01993,1,Patrick Hand,521,515,http://scripts.sil.org/OFL
+handdrawn-explainer-video,assets/fonts/ZCOOLKuaiLe.ttf,ttf,1513964,b3ed6f358cb69f9232eb7e794267767e51d8aeeeeeb612a81a24efb52f0b6bae,1,ZCOOL KuaiLe,7054,7053,https://openfontlicense.org
+hyperframes-kinetic-typography-word-wall-video,assets/fonts/inter-latin-500-normal.woff2,woff2,24272,f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f,1,Inter Medium,518,230,https://openfontlicense.org
+hyperframes-kinetic-typography-word-wall-video,assets/fonts/inter-latin-800-normal.woff2,woff2,24400,a7d0a50f15d389cad679238466bdb5fc9787aa0715719064ce25abaff042820d,1,Inter ExtraBold,518,230,https://openfontlicense.org
+hyperframes-kinetic-typography-word-wall-video,assets/fonts/source-serif-4-latin-400-normal.woff2,woff2,20088,02194deb92d3975dd30e11a3824a1f1db32b48c93654e60560cb81ce8e7b5f95,1,Source Serif 4,331,231,http://scripts.sil.org/OFL
+hyperframes-stat-reel-video,assets/fonts/figtree-latin-300-italic.woff2,woff2,11216,63f7198905a11a6c809ee6479de9f9ad88573984876abb9cf3b4dcb0e4a7a859,1,Figtree Light Light,264,222,https://openfontlicense.org
+hyperframes-stat-reel-video,assets/fonts/figtree-latin-variable-normal.woff2,woff2,20156,4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd,1,Figtree Light,265,222,https://openfontlicense.org
+illustre,references/Excalifont-Regular.woff2,woff2,24956,e4423b318e11432aff2e6e865e300b7ca270f92321a3f56632268fede01c1b48,1,Excalifont,217,212,
+k2f,catalog/assets/fonts/NotoSansMath-Regular.ttf,ttf,1015684,fe380412e05c2cca4b712644c58ed38ed7b1e3153bc483a8b38725fa487b8830,1,Noto Sans Math,5130,3033,https://openfontlicense.org
+k2f,catalog/assets/fonts/NotoSerif-Regular.ttf,ttf,712444,19e72cd8d595fae5bd74a5206f5d938512e1183d4fed7abb1ec1be1d7efa5f88,1,Noto Serif,3830,2965,https://scripts.sil.org/OFL
+k2f,catalog/assets/fonts/Roboto-Regular.ttf,ttf,146004,dbd285b518e398832f6f4a736109c355ce25a49546bfce41bab256c9ef7e56eb,1,Roboto,1321,922,https://openfontlicense.org
+k2f,starter/assets/fonts/Roboto-Regular.ttf,ttf,146004,dbd285b518e398832f6f4a736109c355ce25a49546bfce41bab256c9ef7e56eb,1,Roboto,1321,922,https://openfontlicense.org
+lead-media-edit,assets/fonts/Inter-Medium.ttf,ttf,315132,a645f55492d1c8cdace43c72be8cbec08e680b5a86d8b4c2d1c50d6e41e9cc96,1,Inter Medium,2547,2505,http://scripts.sil.org/OFL
+lead-media-edit,assets/fonts/Inter-SemiBold.ttf,ttf,316220,b0b540e69bf6717016e33874670e09acf4bffc2ca3f4c1cf174a4ff696308c65,1,Inter SemiBold,2547,2505,http://scripts.sil.org/OFL
+liangqin-brand-body,assets/fonts/OPPO-Sans-4.0.woff2,woff2,215608,b76eb7d3b74771cd64d0db7c2d92d231fadeb3dac50c784cbd45b2adea82ecb4,1,OPPO Sans 4.0,848,628,
+liangqin-brand-body,assets/fonts/SweiSugarCJKtc-ExtraLight.woff2,woff2,105052,cbfd44a87e50dfe1c16e1d73afdef964a0dbc0194e35dff8b274d796e8d95505,1,Swei Sugar CJK TC,824,628,
+making-of-film,assets/starter/fonts/Geist-Variable.woff2,woff2,69488,3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e,1,Geist,975,728,https://openfontlicense.org
+making-of-film,assets/starter/fonts/GeistMono-Variable.woff2,woff2,71212,5d93ee62680bbec1abc5405c2658311f9396f6f9a821ef8551ec463887e600d4,1,Geist Mono,1159,889,https://openfontlicense.org
+making-of-film,assets/starter/fonts/GeistSerifVF.woff2,woff2,49036,022e59b139ab2ce6962d91fe08539ea9e5f4a734d1bdffbf6fbbb9bc46921e96,1,Geist Serif,898,465,https://openfontlicense.org
+mind-clarity-journey,assets/arimo-400.ttf,ttf,321444,fc6590f5386da9ea8b0051ebf9d4c1ee26d049e9f59e3d00a3b6ef4bad2f4207,1,Arimo,3301,3010,https://openfontlicense.org
+mind-clarity-journey,assets/arimo-700.ttf,ttf,322036,0ce1356e312050b57e7c36382401acac81221013bcd91ba75ea2244f10351268,1,Arimo,3301,3010,https://openfontlicense.org
+mjdesign,fonts/DepartureMono-Regular.woff2,woff2,22496,5b4fed1daa90708aa9c6ee1190abca9dc22164a1c1def0020386e46b61038cfb,1,Departure Mono,1186,1079,https://scripts.sil.org/OFL
+motion-broll,engine/fonts/Geist-Variable.woff2,woff2,69652,a369fcf5628ea2aa4e1b9e2ec6a5b3624e365bda588e1f0f2f12b564f728fbb8,1,Geist,975,728,https://openfontlicense.org
+motion-broll,engine/fonts/GeistMono-Medium.woff2,woff2,51500,85b99e603f84a47dc8118b5af058ad8f387d7c507a00faeef1b5b60eb371e844,1,Geist Mono Medium,1159,889,https://openfontlicense.org
+motion-formats,examples/demo/assets/fonts/anton.woff2,woff2,12004,23aab0b2692a0c89eb7997d3c7cf5bda41276d6cd4ab6cc0edc3edfcece32b09,1,Anton,283,232,https://scripts.sil.org/OFL
+motion-formats,examples/demo/assets/fonts/press-start-2p.woff2,woff2,4704,42144b97bd2942ea606e5d880684eae0f7be5c804bdd57b1faac5a8d7699ae6e,1,Press Start 2P,225,220,http://scripts.sil.org/OFL
+motion-formats,examples/demo/assets/fonts/vt323.woff2,woff2,7192,043a60145af2ddbcd0a6452625cb0bfc4e18b222c76dcd1d4a0106715472faba,1,VT323,235,224,http://scripts.sil.org/OFL
+motion-future,assets/jetbrains-mono-subset.ttf,ttf,91912,0e5fd8ca606481426e7ba56403c2638345be6a388572944b2947e918fb229231,1,JetBrains Mono,397,210,
+motion-future,assets/unbounded-subset.ttf,ttf,140768,87cde87457f2cefc81445ed08d2b0347e40de53d2657c40516646109b79c14bd,1,Unbounded,378,204,
+motion-pilot,fonts/Outfit.ttf,ttf,110884,fc7287273e66929776e2ba54f144fe699080bec29f61bf649d70d871468aeade,1,Outfit Thin,416,360,https://scripts.sil.org/OFL
+motion-pilot,fonts/SpaceGrotesk.ttf,ttf,136676,acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72,1,Space Grotesk Light,1001,735,https://scripts.sil.org/OFL
+motion-ui-morph,assets/geist-medium.ttf,ttf,35436,6a868615700d57f9bc0dd789a2748ff9bcc19bc17927695b998b01d4d0d22618,1,Geist,351,198,https://openfontlicense.org
+motion-ui-morph,assets/geist-regular.ttf,ttf,35404,e032eb160e81f82af36d5c0d3c8f6db940fbcbfe145b6f3ce8d7b0e49a570012,1,Geist,351,198,https://openfontlicense.org
+motion-ui-morph,assets/geist-semibold.ttf,ttf,35456,763d6d0717c5793f9d8c993eb098bf9c048b6c6462b48cf7c1dd905e47b854a4,1,Geist,351,198,https://openfontlicense.org
+motion-video,templates/fonts/inter.woff2,woff2,48256,3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62,1,Inter,518,230,https://openfontlicense.org
+motion-video,templates/fonts/jetbrains-mono.woff2,woff2,31432,83c005d49d8a6a50474c73a5a36ac0468076e9c4a29da7bdb14995d80560a5be,1,JetBrains Mono,394,229,https://scripts.sil.org/OFL
+motion-visual-lesson,assets/short-stack-regular.ttf,ttf,21516,1ce5921cb2a0ab31ebc64909597b022368b43c885c17c622f4433228b45eb163,1,Short Stack,96,95,
+motionmaxxing,runtime/fonts/InterVariable.woff2,woff2,345588,8af7bd5b545567adffb3dfceb5bedb353a522d7bf1b3a2b8af7b6064156babc0,1,Inter Variable,2926,2857,http://scripts.sil.org/OFL
+motionmaxxing,runtime/hero3d/fonts/Inter-Bold-Latin.ttf,ttf,28312,cc1ec0a102b1d285f952588f3cf0997b02ccd820cac04985696df6f38e0baee6,1,Inter Variable,222,199,http://scripts.sil.org/OFL
+narrative-pitch,assets/manrope.ttf,ttf,165420,d0639be45d0af36e798172419d7bd173c4bd4f29e2b76cbb69db1d11bf8b0a40,1,Manrope ExtraLight,742,678,http://scripts.sil.org/OFL
+narrative-pitch,assets/spacegrotesk.ttf,ttf,136676,acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72,1,Space Grotesk Light,1001,735,https://scripts.sil.org/OFL
+neoclassical-ledger-ui,demo/assets/geist-mono.woff2,woff2,71212,5d93ee62680bbec1abc5405c2658311f9396f6f9a821ef8551ec463887e600d4,1,Geist Mono,1159,889,https://openfontlicense.org
+neoclassical-ledger-ui,demo/assets/geist-sans.woff2,woff2,69488,3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e,1,Geist,975,728,https://openfontlicense.org
+neoclassical-ledger-ui,demo/assets/geist-serif.woff2,woff2,46904,98979c19f111bc48d731702d40b8707845b667def7f722ee1b49346a75151dad,1,Geist Serif,898,465,https://openfontlicense.org
+openmotion-sale-carousel,assets/fonts/Anton-Regular.woff2,woff2,12004,23aab0b2692a0c89eb7997d3c7cf5bda41276d6cd4ab6cc0edc3edfcece32b09,1,Anton,283,232,https://scripts.sil.org/OFL
+openmotion-sale-countdown,assets/fonts/Anton-Regular.woff2,woff2,12004,23aab0b2692a0c89eb7997d3c7cf5bda41276d6cd4ab6cc0edc3edfcece32b09,1,Anton,283,232,https://scripts.sil.org/OFL
+openmotion-sale-promo,assets/fonts/Anton-Regular.woff2,woff2,12004,23aab0b2692a0c89eb7997d3c7cf5bda41276d6cd4ab6cc0edc3edfcece32b09,1,Anton,283,232,https://scripts.sil.org/OFL
+opus-code-animation,references/mograph-reel/fonts/Anton-400.woff2,woff2,12004,23aab0b2692a0c89eb7997d3c7cf5bda41276d6cd4ab6cc0edc3edfcece32b09,1,Anton,283,232,https://scripts.sil.org/OFL
+opus-code-animation,references/mograph-reel/fonts/ArchivoBlack-400.woff2,woff2,9792,4eca2abdbbc1998c3a286e2e83a2256be5263ccb801aa93b00c64fea891efd3a,1,Archivo Black,231,220,http://scripts.sil.org/OFL
+opus-code-animation,references/mograph-reel/fonts/JetBrainsMono-500.woff2,woff2,31340,2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4,1,JetBrains Mono,394,229,https://scripts.sil.org/OFL
+opus-code-animation,references/mograph-reel/fonts/JetBrainsMono-700.woff2,woff2,31340,2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4,1,JetBrains Mono,394,229,https://scripts.sil.org/OFL
+orbit-card,assets/archivo-regular.ttf,ttf,110708,01170409e32e22123a354fbaa7dcb5ca5300790bb77c05d569ec8fdc394e78c9,1,Archivo,774,653,http://scripts.sil.org/OFL
+orbit-card,assets/archivo-semibold.ttf,ttf,111872,f3a513d89abf3bf1d5aa906b15f21eefe7a7c98a6cf6463929a0a4032639d264,1,Archivo SemiBold,781,653,http://scripts.sil.org/OFL
+painted-product-showcase,demo/assets/geist-mono.woff2,woff2,71212,5d93ee62680bbec1abc5405c2658311f9396f6f9a821ef8551ec463887e600d4,1,Geist Mono,1159,889,https://openfontlicense.org
+painted-product-showcase,demo/assets/geist-sans.woff2,woff2,69488,3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e,1,Geist,975,728,https://openfontlicense.org
+painted-product-showcase,demo/assets/geist-serif.woff2,woff2,46904,98979c19f111bc48d731702d40b8707845b667def7f722ee1b49346a75151dad,1,Geist Serif,898,465,https://openfontlicense.org
+prototype,assets/caveat-latin-cyr.woff2,woff2,130192,5dc284f01550e8619e2c264d6931d360bdb309e255eb15e64e9319659ccac9d3,1,Caveat,586,311,
+reels-infografika,fonts/JetBrainsMono-Regular.ttf,ttf,273900,a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f,1,JetBrains Mono,1743,1363,https://scripts.sil.org/OFL
+reels-infografika,fonts/Manrope-Bold.ttf,ttf,96800,4aed5d180a4f41ed21f07e678486f889bb40eb0ddf5f473769b6302f507d1e36,1,Manrope,740,678,http://scripts.sil.org/OFL
+reels-infografika,fonts/Manrope-ExtraBold.ttf,ttf,97524,5be6d9b21d23981ab520f0bfc7800c434c9d093467ef24b85b16877e7709b03b,1,Manrope ExtraBold,740,678,http://scripts.sil.org/OFL
+reels-infografika,fonts/Manrope-Light.ttf,ttf,96728,d846bf4ff042a2d9ff27109aeaf64228c94d88ab6cf7ba4ac6bacff018e73f34,1,Manrope Light,740,678,http://scripts.sil.org/OFL
+reels-montazh-pro,engine/fonts/JetBrainsMono-Regular.ttf,ttf,273900,a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f,1,JetBrains Mono,1743,1363,https://scripts.sil.org/OFL
+reels-montazh-pro,engine/fonts/Manrope-Bold.ttf,ttf,96800,4aed5d180a4f41ed21f07e678486f889bb40eb0ddf5f473769b6302f507d1e36,1,Manrope,740,678,http://scripts.sil.org/OFL
+reels-montazh-pro,engine/fonts/Manrope-ExtraBold.ttf,ttf,97524,5be6d9b21d23981ab520f0bfc7800c434c9d093467ef24b85b16877e7709b03b,1,Manrope ExtraBold,740,678,http://scripts.sil.org/OFL
+reels-montazh-pro,engine/fonts/Manrope-Light.ttf,ttf,96728,d846bf4ff042a2d9ff27109aeaf64228c94d88ab6cf7ba4ac6bacff018e73f34,1,Manrope Light,740,678,http://scripts.sil.org/OFL
+request-transit,core/fonts/arimo-400.woff,woff,12292,dbf902abf7ef619c39aeff17c6f8f22767d3de6efb30151140ae2edfc7f15b14,1,Arimo,213,202,
+request-transit,core/fonts/arimo-700.woff,woff,12428,90cced7a60c5952de99dae44769cdafdbea1e68a9921daab64ad982f644a5fb6,1,Arimo,213,202,
+roblox-ui,references/fonts/Fredoka-Bold.ttf,ttf,48588,a7d1d662d6afe2bc7f9ba11dc6247eb06d9587c2210fee04d9edb83d555670c2,1,Fredoka,327,320,http://scripts.sil.org/OFL
+roblox-ui,references/fonts/Fredoka-SemiBold.ttf,ttf,48768,594cd6463e8eccef94423fba8e0114c137492f6415af4b414b21b73abcb644a8,1,Fredoka SemiBold,327,320,http://scripts.sil.org/OFL
+roblox-ui,references/fonts/FredokaOne-Regular.ttf,ttf,42068,44c72ebd0a8dd0586295b81c790624a976d353f7f751dbc98bff19e4ffd65721,1,Fredoka One,235,228,http://scripts.sil.org/OFL
+room,app/fonts/jetbrains-mono-500-latin.woff2,woff2,21876,615a7673d37b1dd624e2deeb572a1a238f9b32981bf3fc44f87aa14f3bd7d04b,1,JetBrains Mono Medium,394,229,https://scripts.sil.org/OFL
+room,app/fonts/zen-kaku-gothic-new-500-latin.woff2,woff2,9588,e4ab8e9dc6984461551cf416f31f8e976cccee7359464ba4b86163c62d233251,1,Zen Kaku Gothic New Medium,229,219,https://scripts.sil.org/OFL
+room,app/fonts/zen-kaku-gothic-new-700-latin.woff2,woff2,9680,3be1f563567099c0b7350440246e5861621da99e68900890978d5824dead5f4c,1,Zen Kaku Gothic New,229,219,https://scripts.sil.org/OFL
+room,app/fonts/zen-kaku-gothic-new-900-kanji.woff2,woff2,1188,fa5b8a2ce02ea63405590e1a0182d30742edebf96e62a0a85caf472cec38f2a5,1,Zen Kaku Gothic New Black,4,3,https://scripts.sil.org/OFL
+scenario-playable-ads,assets/fonts/fredoka/Fredoka-Bold.woff2,woff2,14844,be5bf1116137720ddd047885c22d7542c9ee861b2d1e466f8737b849508cbad5,1,Fredoka Light,222,202,http://scripts.sil.org/OFL
+scenario-playable-ads,assets/fonts/lilita-one/LilitaOne-Regular.woff2,woff2,10672,d2575d4fa3632580aafcbcdf6978b3b57e144b90cf5bd9c2c98194f28b869704,1,Lilita One,214,211,http://scripts.sil.org/OFL
+scenario-playable-ads,assets/fonts/orbitron/Orbitron-ExtraBold.woff2,woff2,6716,90423db4185eeab03301ed16d0f0f30557540ff89b0b0c8562515db7024186d3,1,Orbitron ExtraBold,187,183,http://scripts.sil.org/OFL
+scenario-playable-ads,assets/fonts/rajdhani/Rajdhani-Bold.woff2,woff2,20888,ca0b50f1e654049f21b45e2605fd6a412f2b8fa061c129a029d241b5e275c605,1,Rajdhani,311,310,http://scripts.sil.org/OFL
+scroll-scrubbed-object-handoff,demo/assets/geist-mono.woff2,woff2,71212,5d93ee62680bbec1abc5405c2658311f9396f6f9a821ef8551ec463887e600d4,1,Geist Mono,1159,889,https://openfontlicense.org
+scroll-scrubbed-object-handoff,demo/assets/geist-sans.woff2,woff2,69488,3626eba547294501c8a4d662c7d9ea3b49734409a4c5a1ccf12fa86429b1687e,1,Geist,975,728,https://openfontlicense.org
+scroll-scrubbed-object-handoff,demo/assets/geist-serif.woff2,woff2,46904,98979c19f111bc48d731702d40b8707845b667def7f722ee1b49346a75151dad,1,Geist Serif,898,465,https://openfontlicense.org
+sky-water-tessellation,assets/Geist-400.ttf,ttf,169056,73894e0448cae90a92b6c2f8732b7bb9acb7b94c418bff559dad4a18e1de9659,1,Geist,975,728,https://openfontlicense.org
+slipstream-captions,assets/JetBrainsMono-Regular.ttf,ttf,60436,05921d4021aa2163cdb14d93e10540da1a5f9b7bc45ba57a8828b3eda14b07e9,1,JetBrains Mono,532,331,https://scripts.sil.org/OFL
+social-canvas,assets/manrope.ttf,ttf,165420,d0639be45d0af36e798172419d7bd173c4bd4f29e2b76cbb69db1d11bf8b0a40,1,Manrope ExtraLight,742,678,http://scripts.sil.org/OFL
+social-canvas,assets/spacegrotesk.ttf,ttf,136676,acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72,1,Space Grotesk Light,1001,735,https://scripts.sil.org/OFL
+social-overlays,examples/demo/assets/fonts/tiktok-sans-400-latin.woff2,woff2,21272,fc41f06a124aded399cfb8a69786a859616862b72328335f5d8a05b88e40f3b4,1,TikTok Sans Light,296,225,https://openfontlicense.org
+social-overlays,examples/demo/assets/fonts/tiktok-sans-700-latin.woff2,woff2,21712,007b5412ca81a1216c46ff052a28617c1b6c5f9eb84a3511c5327a0b417d0794,1,TikTok Sans Light,297,225,https://openfontlicense.org
+stack-diagram,assets/fonts/Geist.woff2,woff2,29400,19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1,1,Geist,288,225,https://openfontlicense.org
+stack-diagram,assets/fonts/JetBrainsMono.woff2,woff2,31340,2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4,1,JetBrains Mono,394,229,https://scripts.sil.org/OFL
+stick-figure,engine/template/web/fonts/Lora-Variable.ttf,ttf,212196,822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7,1,Lora,892,778,https://scripts.sil.org/OFL
+stick-figure,engine/template/web/fonts/Poppins-Bold.ttf,ttf,155996,983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c,1,Poppins,1060,471,https://scripts.sil.org/OFL
+tk-video,references/video/assets/pretendard-regular.woff2,woff2,765892,fad853f7f47c6c8b103171e7193fa095708cdcd70850a71d93aa5379e8a61d63,1,Pretendard,14716,14336,http://scripts.sil.org/OFL
+tk-video,references/video/assets/pretendard/pretendard-regular.otf,otf,1574352,3ffbacde6ab8411f1d2db54bb9b1f0b3ee2a738932033722cf0388c06aed1c93,1,Pretendard,14716,14336,http://scripts.sil.org/OFL
+video-add-content-cards,assets/fonts/Lexend-VariableFont_wght.ttf,ttf,174528,91342a7f7da58a6bc398057da404b563d8890cc755ab312718a7cea515c09232,1,Lexend,845,685,https://scripts.sil.org/OFL
+video-editing-skill,fonts/Poppins-Bold.ttf,ttf,155996,983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c,1,Poppins,1060,471,https://scripts.sil.org/OFL
+video-editing-skill,fonts/Poppins-ExtraBold.ttf,ttf,154836,f2ab17c1a63a0ecc12c2461848fc8a469395e3cd2d641803e889c643d9f958e1,1,Poppins ExtraBold,1060,471,https://scripts.sil.org/OFL
+video-motion,exemplo-kit/fonts/BricolageGrotesque.woff2,woff2,76888,a79fdb52d4a5c76552452f69202add96e287401fff03d3e8c0e38b4dcb5a99cd,1,Bricolage Grotesque 96pt ExtraBold,268,226,https://scripts.sil.org/OFL
+video-motion,exemplo-kit/fonts/InstrumentSerif.woff2,woff2,21032,5eb09b5ac0e28b67c2f041c8ba6d244604ca0c0980d65912ab2d47fed84ddc31,1,Instrument Serif,220,206,https://scripts.sil.org/OFL
+video-motion,exemplo-kit/fonts/Inter.woff2,woff2,48256,3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62,1,Inter,518,230,https://openfontlicense.org
+video-template-frame-bold-signal,source/fonts/f33452e776f666632.woff2,woff2,9792,4eca2abdbbc1998c3a286e2e83a2256be5263ccb801aa93b00c64fea891efd3a,1,Archivo Black,231,220,http://scripts.sil.org/OFL
+video-template-frame-bold-signal,source/fonts/f45772e776f666632.woff2,woff2,6772,d699664b145bfeeccc66a4cce7fa55e14eb63efd7ec6b0b2ec52e25dd98f3917,1,Space Grotesk Light,158,113,https://scripts.sil.org/OFL
+video-template-frame-bold-signal,source/fonts/f71552e776f666632.woff2,woff2,22320,a0d054c4af557de20afd6ca59f47ab353bcaec49c63ff04b6c9d39d0f8910557,1,Space Grotesk Light,291,230,https://scripts.sil.org/OFL
+video-template-frame-bold-signal,source/fonts/f76512e776f666632.woff2,woff2,6400,372c9e5a54c31769d66ecd35c37142f1ecff9f5996abd7ffff5e97e8032cce96,1,Archivo Black,161,156,http://scripts.sil.org/OFL
+video-template-frame-build-minimal,source/fonts/f6e772e776f666632.woff2,woff2,48432,c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4,1,Inter,518,230,https://openfontlicense.org
+video-template-frame-build-minimal,source/fonts/f77552e776f666632.woff2,woff2,25844,fccca918fea40089dacadc7045861314d1a6bc91f1f323cc1eeb22ebcdb321b5,1,Inter,224,157,https://openfontlicense.org
+video-template-frame-decision-tree,source/fonts/f6e772e776f666632.woff2,woff2,48432,c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4,1,Inter,518,230,https://openfontlicense.org
+video-template-frame-decision-tree,source/fonts/f77552e776f666632.woff2,woff2,25844,fccca918fea40089dacadc7045861314d1a6bc91f1f323cc1eeb22ebcdb321b5,1,Inter,224,157,https://openfontlicense.org
+video-template-frame-electric-studio,source/fonts/f4e342e776f666632.woff2,woff2,24576,e310b55a7fd9677f5e3555e6c6c4d064fa1f1d24393f0ddbe217cea12a8c432f,1,Manrope ExtraLight,280,218,http://scripts.sil.org/OFL
+video-template-frame-electric-studio,source/fonts/f5a772e776f666632.woff2,woff2,2592,e8c0b39992f06b3dc9a9834494088014859f363bf6ca8792b6bb07e17c7965f3,1,Manrope ExtraLight,15,13,http://scripts.sil.org/OFL
+video-template-frame-glitch-title,source/fonts/f2d342e776f666632.woff2,woff2,31340,2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4,1,JetBrains Mono,394,229,https://scripts.sil.org/OFL
+video-template-frame-glitch-title,source/fonts/f45772e776f666632.woff2,woff2,6772,d699664b145bfeeccc66a4cce7fa55e14eb63efd7ec6b0b2ec52e25dd98f3917,1,Space Grotesk Light,158,113,https://scripts.sil.org/OFL
+video-template-frame-glitch-title,source/fonts/f46672e776f666632.woff2,woff2,1664,9343de2ca5d9549f792e7962375af8efb0f320c7643bfd36c884b5a30e5c396f,1,JetBrains Mono,15,10,https://scripts.sil.org/OFL
+video-template-frame-glitch-title,source/fonts/f71552e776f666632.woff2,woff2,22320,a0d054c4af557de20afd6ca59f47ab353bcaec49c63ff04b6c9d39d0f8910557,1,Space Grotesk Light,291,230,https://scripts.sil.org/OFL
+video-template-frame-logo-outro,source/fonts/f65382e776f666632.woff2,woff2,44916,83d548cd73ef2e039167db3adb5ea9d7a7870466ffc8a162c9820bc348938aaf,1,Inter Tight,482,231,https://scripts.sil.org/OFL
+video-template-frame-logo-outro,source/fonts/f6d672e776f666632.woff2,woff2,26644,4a89b86d992e34430a1674dd4d300520b6bdbc60d12f3eadcb0075e3baa78be9,1,Inter Tight,224,163,https://scripts.sil.org/OFL
+video-template-frame-logo-outro,source/fonts/f6e772e776f666632.woff2,woff2,48432,c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4,1,Inter,518,230,https://openfontlicense.org
+video-template-frame-logo-outro,source/fonts/f77552e776f666632.woff2,woff2,25844,fccca918fea40089dacadc7045861314d1a6bc91f1f323cc1eeb22ebcdb321b5,1,Inter,224,157,https://openfontlicense.org
+video-template-frame-nyt-graph,source/fonts/f32552e776f666632.woff2,woff2,33852,b62b98ef69e6e55b28b9bcac84513eb1bdd1d312a344b1c76e979219923224a5,1,Libre Baskerville,270,221,https://openfontlicense.org
+video-template-frame-nyt-graph,source/fonts/f4e6f2e776f666632.woff2,woff2,21748,128ffe37713ca4e5762f6ebb7030d03311042d80e3d4968a34219ab8519cf30c,1,Libre Franklin Thin,204,142,https://openfontlicense.org
+video-template-frame-nyt-graph,source/fonts/f624a2e776f666632.woff2,woff2,29336,d21d1545591ddfa2ce9c208879298e9086b1a8dba7c81d50b686c70a259e91e8,1,Libre Franklin Thin,262,227,https://openfontlicense.org
+video-template-frame-nyt-graph,source/fonts/f726f2e776f666632.woff2,woff2,35460,1b43b44b580f524de254ecb11fb2230bacb2a4a45533687473e8770b1737f25e,1,Libre Baskerville,621,496,https://openfontlicense.org
+video-template-frame-pentagram-stat,source/fonts/f50552e776f666632.woff2,woff2,13216,2518e8eb97cd2b36dbf380d085e47bbc0df5c32fc6adc32fe1ca6edce192cee0,1,Archivo SemiBold,136,115,http://scripts.sil.org/OFL
+video-template-frame-pentagram-stat,source/fonts/f526e2e776f666632.woff2,woff2,34940,7150c0ec5ad356453013d11affec1fbab95de0dd2dcecb043b4f1cb7f87c4ba4,1,Archivo SemiBold,302,230,http://scripts.sil.org/OFL
+video-template-frame-play-mode,source/fonts/f54352e776f666632.woff2,woff2,11292,733e38d83eb5b9608cb3c128ec76226635fb17bb5c60643b3e3eaa540ada3661,1,Nunito ExtraLight Black,204,144,https://scripts.sil.org/OFL
+video-template-frame-play-mode,source/fonts/f65672e776f666632.woff2,woff2,16632,f56df87c3dfc3c9524669d9dbb69969157e2114df6e8e602e37943cfefdd1863,1,Nunito ExtraLight Black,292,230,https://scripts.sil.org/OFL
+video-template-frame-product-promo,source/fonts/f6e772e776f666632.woff2,woff2,48432,c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4,1,Inter,518,230,https://openfontlicense.org
+video-template-frame-product-promo,source/fonts/f77552e776f666632.woff2,woff2,25844,fccca918fea40089dacadc7045861314d1a6bc91f1f323cc1eeb22ebcdb321b5,1,Inter,224,157,https://openfontlicense.org
+video-template-frame-takram-organic,source/fonts/f4e342e776f666632.woff2,woff2,24576,e310b55a7fd9677f5e3555e6c6c4d064fa1f1d24393f0ddbe217cea12a8c432f,1,Manrope ExtraLight,280,218,http://scripts.sil.org/OFL
+video-template-frame-takram-organic,source/fonts/f5a772e776f666632.woff2,woff2,2592,e8c0b39992f06b3dc9a9834494088014859f363bf6ca8792b6bb07e17c7965f3,1,Manrope ExtraLight,15,13,http://scripts.sil.org/OFL
+video-template-frame-warm-grain,source/fonts/f424a2e776f666632.woff2,woff2,14760,9e38b3f1575daba3435ef09d33a202585ed5bd204bd0a8c744955c750c2b9091,1,Outfit Thin,172,125,https://scripts.sil.org/OFL
+video-template-frame-warm-grain,source/fonts/f6e772e776f666632.woff2,woff2,32228,92684e4acde79ef07758cd09380b7e01e9824d8b061eddeda046f78c166d7b12,1,Outfit Thin,249,223,https://scripts.sil.org/OFL
+video-template-vfx-text-cursor,source/fonts/f56382e776f666632.woff2,woff2,1156,d2c25018631e008514b0cc05121554b51038987a10744515553d312de5cd2047,1,JetBrains Mono,15,10,https://scripts.sil.org/OFL
+video-template-vfx-text-cursor,source/fonts/f65382e776f666632.woff2,woff2,44916,83d548cd73ef2e039167db3adb5ea9d7a7870466ffc8a162c9820bc348938aaf,1,Inter Tight,482,231,https://scripts.sil.org/OFL
+video-template-vfx-text-cursor,source/fonts/f6d672e776f666632.woff2,woff2,26644,4a89b86d992e34430a1674dd4d300520b6bdbc60d12f3eadcb0075e3baa78be9,1,Inter Tight,224,163,https://scripts.sil.org/OFL
+video-template-vfx-text-cursor,source/fonts/f76412e776f666632.woff2,woff2,21212,d3dcdccdaba31643defe2317942155d4af3ee03951d058adbe8bc02b13e61b0a,1,JetBrains Mono,394,229,https://scripts.sil.org/OFL
+vox-explainer,engine/fonts/GeistMono-Medium.woff2,woff2,51400,7b0d8cbf68357ade96d7d7d7721578ac6e8935aab14da68b89d31cc5816c323c,1,Geist Mono Medium,1157,887,https://openfontlicense.org
+warm-commerce,assets/fraunces.ttf,ttf,360440,177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb,1,Fraunces,698,624,https://scripts.sil.org/OFL
+warm-commerce,assets/manrope.ttf,ttf,165420,d0639be45d0af36e798172419d7bd173c4bd4f29e2b76cbb69db1d11bf8b0a40,1,Manrope ExtraLight,742,678,http://scripts.sil.org/OFL
+whiteboard-reel,template/assets/fonts/caveat.woff2,woff2,74932,891951df5e8b5b0f0bc760d31375405e795c666b5add70437de12d4a6482b33f,1,Caveat,352,226,http://scripts.sil.org/OFL
+whiteboard-reel,template/assets/fonts/geist-mono-latin-wght-normal.woff2,woff2,23128,684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc,1,Geist Mono,264,225,https://openfontlicense.org
+whiteboard-reel,template/assets/fonts/inter.woff2,woff2,48256,3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62,1,Inter,518,230,https://openfontlicense.org
+wireframe-portal-title,assets/fonts/Geist-Bold.ttf,ttf,66588,f032f37d12e82a37977fd1159c01e1a14415672244d2e6865d57e28c74886d03,1,Geist,705,649,https://openfontlicense.org
+wireframe-portal-title,assets/fonts/Geist-Regular.ttf,ttf,66584,09af32bab931f1ccc6e4776c5c39c8ea6c0d59b096f6f6c2959b1fdf18df0901,1,Geist,705,649,https://openfontlicense.org
+wireframe-portal-title,assets/fonts/Geist-SemiBold.ttf,ttf,66620,4c11a19d17e7a608f797e6a7e1f266778cc75510861f61063acaa2c0dec7c906,1,Geist SemiBold,705,649,https://openfontlicense.org
+yuv-reel-covers,fonts/Anton-Regular.woff2,woff2,18612,d0fa07ff63dd60cbc0e2f58e29c802dca2a5ae0276c999f59c6111ab7bbaec3b,1,Anton,283,232,https://scripts.sil.org/OFL
+yuv-reel-covers,fonts/Rubik-700.woff2,woff2,13084,512c74a1d3563402956cf2dde3305474e8c2a5fb7badecc986fbf31827e21707,1,Rubik,165,109,https://scripts.sil.org/OFL
+yuv-reel-covers,fonts/Rubik-900.woff2,woff2,12068,b8e1e2a3146192b828914abd38f416f734daed49fa58d25eeee02bf39abdd711,1,Rubik Black,165,109,https://scripts.sil.org/OFL
+yuv-video-director,assets/Anton-Regular.woff2,woff2,18612,d0fa07ff63dd60cbc0e2f58e29c802dca2a5ae0276c999f59c6111ab7bbaec3b,1,Anton,283,232,https://scripts.sil.org/OFL
+z-wanghong-handwritten-ppt,assets/fonts/Xiaolai-GB2312.woff2,woff2,1657000,1992ed3f1ec7bca924398ff369a0108bb9c30d17cd4cc72009d66d9a7e72bbb6,1,Xiaolai,8911,8817,http://scripts.sil.org/OFL

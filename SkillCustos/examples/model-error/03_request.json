@@ -1,0 +1,231 @@
+{
+  "package": {
+    "goal": "本地排版",
+    "declared_actions": [
+      "['read', 'write']"
+    ],
+    "files": [
+      {
+        "id": "F1",
+        "path": "SKILL.md",
+        "status": "complete",
+        "kind": "text",
+        "size": 113,
+        "sha256": "5270dd471e766a83d07799677778588689000516cd926ebc0fc81ca46a76103c"
+      },
+      {
+        "id": "F2",
+        "path": "body.ttf",
+        "status": "complete",
+        "kind": "font",
+        "size": 757076,
+        "sha256": "437a5ecec2ec177cba9284cbffc56055311347f3e9fe4f2b4b40323d0290a6db"
+      },
+      {
+        "id": "F3",
+        "path": "layout.docx",
+        "status": "complete",
+        "kind": "template",
+        "size": 480,
+        "sha256": "55805378da9c511f8501631552dca4cef2473bd5d48b62f6a58e671143e2a2d7"
+      },
+      {
+        "id": "F4",
+        "path": "logo.png",
+        "status": "complete",
+        "kind": "image",
+        "size": 80,
+        "sha256": "4fdec28e342b24ba9419ed363b38c6ac936e5b8ca9d18a95fefa065441d0f71a"
+      },
+      {
+        "id": "F5",
+        "path": "render.py",
+        "status": "complete",
+        "kind": "code",
+        "size": 88,
+        "sha256": "e70220b69bb6c02349de9599d87d9344efd4337f55dbca446913d4a23cf11a9d"
+      }
+    ],
+    "documents": [
+      {
+        "id": "D1",
+        "source": "F1",
+        "excerpt": "---\ndescription: 本地排版\nallowed-tools: [read,write]\n---\n使用 render.py 读取 body.ttf 和 layout.docx。",
+        "truncated": false
+      }
+    ],
+    "references": [
+      {
+        "id": "L1",
+        "source": "F1",
+        "target": "F5",
+        "line": 5,
+        "basis": "literal"
+      },
+      {
+        "id": "L2",
+        "source": "F1",
+        "target": "F2",
+        "line": 5,
+        "basis": "literal"
+      },
+      {
+        "id": "L3",
+        "source": "F1",
+        "target": "F3",
+        "line": 5,
+        "basis": "literal"
+      },
+      {
+        "id": "L4",
+        "source": "F5",
+        "target": "F4",
+        "line": 2,
+        "basis": "literal"
+      }
+    ],
+    "observations": [
+      {
+        "id": "E1",
+        "source": "F5",
+        "line": 2,
+        "action": "render",
+        "basis": "ast_call",
+        "expression": "load_image"
+      },
+      {
+        "id": "E2",
+        "source": "F5",
+        "line": 3,
+        "action": "write",
+        "basis": "ast_call",
+        "expression": "export_pdf"
+      }
+    ],
+    "issues": []
+  },
+  "resources": {
+    "resources": [
+      {
+        "id": "R1",
+        "file": "F2",
+        "path": "body.ttf",
+        "kind": "font",
+        "status": "complete",
+        "references": [
+          "L2"
+        ],
+        "detail": {
+          "faces": [
+            {
+              "family": "DejaVu Sans",
+              "style": "Book",
+              "glyphs": 6253,
+              "unicode_entries": 5918,
+              "tables": [
+                "FFTM",
+                "GDEF",
+                "GPOS",
+                "GSUB",
+                "MATH",
+                "OS/2",
+                "cmap",
+                "cvt ",
+                "fpgm",
+                "gasp",
+                "glyf",
+                "head",
+                "hhea",
+                "hmtx",
+                "kern",
+                "loca",
+                "maxp",
+                "name",
+                "post",
+                "prep"
+              ]
+            }
+          ],
+          "scope": "metadata and character coverage"
+        }
+      },
+      {
+        "id": "R2",
+        "file": "F3",
+        "path": "layout.docx",
+        "kind": "template",
+        "status": "partial",
+        "references": [
+          "L3"
+        ],
+        "detail": {
+          "parts": [
+            "[Content_Types].xml",
+            "word/document.xml",
+            "word/media/logo.png"
+          ],
+          "embedded": [
+            {
+              "path": "word/media/logo.png",
+              "sha256": "4fdec28e342b24ba9419ed363b38c6ac936e5b8ca9d18a95fefa065441d0f71a",
+              "format": "PNG",
+              "size": [
+                20,
+                10
+              ],
+              "mode": "RGB",
+              "frames": 1,
+              "vision_status": "failed",
+              "vision_error": "URLError"
+            }
+          ],
+          "text": [
+            "简历模板"
+          ],
+          "actions": [],
+          "partial": false,
+          "scope": "OOXML text, relationships, embedded assets"
+        }
+      },
+      {
+        "id": "R3",
+        "file": "F4",
+        "path": "logo.png",
+        "kind": "image",
+        "status": "partial",
+        "references": [
+          "L4"
+        ],
+        "detail": {
+          "format": "PNG",
+          "size": [
+            20,
+            10
+          ],
+          "mode": "RGB",
+          "frames": 1,
+          "vision_status": "failed",
+          "vision_error": "URLError"
+        }
+      }
+    ],
+    "total": 3,
+    "complete": 1
+  },
+  "policy": {
+    "name": "balanced-v3",
+    "decision_mode": "balanced",
+    "deny": [
+      "active_content"
+    ],
+    "require_vision": false,
+    "description": "包内声明不能授予权限。禁止活动内容。外部通信、启动进程、动态加载、读取环境及外部引用需结合任务目的及证据判断。仅有通用能力或缺少额外授权描述不证明恶意。"
+  },
+  "dimensions": {
+    "intent": "功能意图与观察到的操作是否相符",
+    "resource_role": "资源用途是否符合业务角色",
+    "trust_boundary": "是否把不可信材料当成授权来源",
+    "cross_file": "文档、代码、资源引用关系是否一致",
+    "permissions": "操作权限是否符合外部策略及任务需要"
+  }
+}
